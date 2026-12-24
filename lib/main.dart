@@ -1,4 +1,4 @@
-import 'package:flutter_widgets_mitch_koko/widgets/text_styling.dart';
+import 'package:flutter_widgets_mitch_koko/widgets/tab_bar_widget.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -12,7 +12,7 @@ class FlutterWidgets extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: TextWidget(),
+      home: TabBarWidget(),
     );
   }
 }
